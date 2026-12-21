@@ -31,12 +31,12 @@ X-Powered-By: ASP.NET
     "links": [
         {
             "rel": "void",
-            "href": "https://www.beanstream.com/api/v1/payments/1000001/void",
+            "href": "https://api.bam.shift4api.net/v1/payments/1000001/void",
             "method": "POST"
         },
         {
             "rel": "return",
-            "href": "https://www.beanstream.com/api/v1/payments/1000001/returns",
+            "href": "https://api.bam.shift4api.net/v1/payments/1000001/returns",
             "method": "POST"
         }
     ]

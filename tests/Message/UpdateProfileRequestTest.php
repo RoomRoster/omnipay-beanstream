@@ -39,7 +39,7 @@ class UpdateProfileRequestTest extends TestCase
     {
         $this->assertSame($this->request, $this->request->setProfileId('1'));
         $this->assertSame('1', $this->request->getProfileId());
-        $this->assertSame('https://www.beanstream.com/api/v1/profiles/' . $this->request->getProfileId(), $this->request->getEndpoint());
+        $this->assertSame('https://api.bam.shift4api.net/v1/profiles/' . $this->request->getProfileId(), $this->request->getEndpoint());
     }
 
     public function testLanguage()

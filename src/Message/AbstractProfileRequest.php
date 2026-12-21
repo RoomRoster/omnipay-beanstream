@@ -2,7 +2,7 @@
 
 abstract class AbstractProfileRequest extends AbstractRequest
 {
-    protected $endpoint = 'https://www.beanstream.com/api/v1/profiles';
+    protected $endpoint = 'https://api.bam.shift4api.net/v1/profiles';
 
     public function getProfileId()
     {
@@ -37,7 +37,7 @@ abstract class AbstractProfileRequest extends AbstractRequest
     public function sendData($data)
     {
         $header = base64_encode($this->getMerchantId() . ':' . $this->getApiPasscode());
-        
+
         if (!empty($data)) {
             $httpResponse = $this->httpClient->request(
                 $this->getHttpMethod(),

@@ -2,7 +2,7 @@
 
 abstract class AbstractRequest extends \Omnipay\Common\Message\AbstractRequest
 {
-    protected $endpoint = 'https://www.beanstream.com/api/v1';
+    protected $endpoint = 'https://api.bam.shift4api.net/v1';
 
     public function getEndpoint()
     {
@@ -147,7 +147,7 @@ abstract class AbstractRequest extends \Omnipay\Common\Message\AbstractRequest
     public function sendData($data)
     {
         $header = base64_encode($this->getMerchantId() . ':' . $this->getApiPasscode());
-        
+
         if (!empty($data)) {
             $httpResponse = $this->httpClient->request(
                 $this->getHttpMethod(),
