@@ -31,7 +31,7 @@ X-Powered-By: ASP.NET
     "links": [
         {
             "rel": "complete",
-            "href": "https://www.beanstream.com/api/v1/payments/1000001/completions",
+            "href": "https://api.bam.shift4api.net/v1/payments/1000001/completions",
             "method": "POST"
         }
     ]

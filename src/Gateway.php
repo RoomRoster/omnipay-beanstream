@@ -5,7 +5,7 @@ use Omnipay\Common\AbstractGateway;
 /**
  * Beanstream Gateway
  *
- * @link https://www.beanstream.com/
+ * @link https://web.na.bambora.com/
  */
 class Gateway extends AbstractGateway
 {

@@ -200,7 +200,7 @@ class GatewayTest extends GatewayTestCase
         $this->assertSame(100, $request->getTransactionReference());
         $this->assertSame('10.00', $request->getAmount());
         $this->assertSame('POST', $request->getHttpMethod());
-        $this->assertSame('https://www.beanstream.com/api/v1/payments/100/returns', $request->getEndpoint());
+        $this->assertSame('https://api.bam.shift4api.net/v1/payments/100/returns', $request->getEndpoint());
     }
 
     /**
@@ -218,7 +218,7 @@ class GatewayTest extends GatewayTestCase
         $this->assertSame(100, $request->getTransactionReference());
         $this->assertSame('10.00', $request->getAmount());
         $this->assertSame('POST', $request->getHttpMethod());
-        $this->assertSame('https://www.beanstream.com/api/v1/payments/100/void', $request->getEndpoint());
+        $this->assertSame('https://api.bam.shift4api.net/v1/payments/100/void', $request->getEndpoint());
     }
 
     /**
@@ -236,6 +236,6 @@ class GatewayTest extends GatewayTestCase
         $this->assertSame(100, $request->getTransactionReference());
         $this->assertSame('10.00', $request->getAmount());
         $this->assertSame('POST', $request->getHttpMethod());
-        $this->assertSame('https://www.beanstream.com/api/v1/payments/100/completions', $request->getEndpoint());
+        $this->assertSame('https://api.bam.shift4api.net/v1/payments/100/completions', $request->getEndpoint());
     }
 }

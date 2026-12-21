@@ -18,7 +18,7 @@ class DeleteProfileCardRequestTest extends TestCase
         $this->assertSame($this->request, $this->request->setCardId('2'));
         $this->assertSame('1', $this->request->getProfileId());
         $this->assertSame('2', $this->request->getCardId());
-        $this->assertSame('https://www.beanstream.com/api/v1/profiles/' . $this->request->getProfileId() . '/cards/' . $this->request->getCardId(), $this->request->getEndpoint());
+        $this->assertSame('https://api.bam.shift4api.net/v1/profiles/' . $this->request->getProfileId() . '/cards/' . $this->request->getCardId(), $this->request->getEndpoint());
     }
 
     public function testHttpMethod()

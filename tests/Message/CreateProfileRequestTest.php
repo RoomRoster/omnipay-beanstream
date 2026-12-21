@@ -34,7 +34,7 @@ class CreateProfileRequestTest extends TestCase
 
     public function testEndpoint()
     {
-        $this->assertSame('https://www.beanstream.com/api/v1/profiles', $this->request->getEndpoint());
+        $this->assertSame('https://api.bam.shift4api.net/v1/profiles', $this->request->getEndpoint());
     }
 
     public function testLanguage()

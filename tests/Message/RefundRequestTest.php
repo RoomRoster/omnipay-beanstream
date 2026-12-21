@@ -28,7 +28,7 @@ class RefundRequestTest extends TestCase
 
     public function testEndpoint()
     {
-        $this->assertSame('https://www.beanstream.com/api/v1/payments/1000001/returns', $this->request->getEndpoint());
+        $this->assertSame('https://api.bam.shift4api.net/v1/payments/1000001/returns', $this->request->getEndpoint());
     }
 
     public function testSendSuccess()
@@ -59,7 +59,7 @@ class RefundRequestTest extends TestCase
         $this->assertSame(49, $response->getCode());
         $this->assertSame(3, $response->getCategory());
         $this->assertSame('Invalid transaction request string', $response->getMessage());
-        $this->assertSame('https://www.beanstream.com/docs/errors#49', $response->getReference());
+        $this->assertSame('https://docs.na.worldline-solutions.com/build-your-integration/payment-apis/payment-api/payment-api-response-codes', $response->getReference());
         $this->assertFalse($response->isSuccessful());
         $this->assertNull($response->getTransactionReference());
         $this->assertNull($response->getOrderNumber());
